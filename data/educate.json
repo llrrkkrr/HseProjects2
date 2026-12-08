@@ -1,0 +1,27 @@
+[
+    {
+    "id": "1",
+    "profession": "Студент",
+    "name": "Короткова Валерия Юрьевна",
+    "email": "vykorotkova@edu.hse.ru",
+    "point1": "https://github.com/llrrkkrr/HseProjects",
+    "point2": "ссылка на контрольную 2",
+    "img": "img/me.jpg"
+    },
+    {
+    "id": "2",
+    "profession": "Академический руководитель",
+    "name": "Томский Савва Константинович",
+    "email": "sktomskiy@edu.hse.ru",
+    "site": "https://www.hse.ru/org/persons/190919224/",
+    "img": "img/nauch.jpg"
+    },
+    {
+    "id": "3",
+    "profession": "Менеджер программы",
+    "name": "Александрова Оксана Владимировна",
+    "email": "oaleksandrova@hse.ru",
+    "site": "https://www.hse.ru/org/persons/95632352",
+    "img": "img/manager.jpg"
+    }
+]

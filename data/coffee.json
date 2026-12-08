@@ -1,0 +1,66 @@
+[
+    {
+    "id": "1",
+    "name": "Американо",
+    "describtion": "Американо сделанный их свежих зерен",
+    "volume": "150",
+    "price": 150,
+    "img": "img/americano.png"
+    },
+    {
+    "id": "2",
+    "name": "Капучино без добавок",
+    "describtion": "Ароматный капучино",
+    "volume": "350",
+    "price": 220,
+    "img": "img/capuch.png"
+    },
+    {
+    "id": "3",
+    "name": "Капучино с сиропом",
+    "describtion": "Сладкий капучино с ванильным сиропом",
+    "volume": "350",
+    "price": 230,
+    "img": "img/capuchdop.jpg"
+    },
+    {
+    "id": "4",
+    "name": "Холодный кофе",
+    "describtion": "Кофе, который взбодрит вас в жаркий день",
+    "volume": "400",
+    "price": 250,
+    "img": "img/coldcoffe.jpg"
+    },
+    {
+    "id": "5",
+    "name": "Эспрессо",
+    "describtion": "Для тех, кому нужно проснуться",
+    "volume": "50",
+    "price": 130,
+    "img": "img/esspresso.png"
+    },
+    {
+    "id": "6",
+    "name": "Латте",
+    "describtion": "Кофе с нежным сливочным вкусом",
+    "volume": "400",
+    "price": 270,
+    "img": "img/latte.png"
+    },
+    {
+    "id": "7",
+    "name": "Латте с сиропом",
+    "describtion": "Кофе с нежным сливочным вкусом и ванильным сиропом",
+    "volume": "400",
+    "price": 300,
+    "img": "img/latte2.png"
+    },
+    {
+    "id": "8",
+    "name": "Раф",
+    "describtion": "Кофе с нежными сливками",
+    "volume": "350",
+    "price": 300,
+    "img": "img/raf.png"
+    }
+]
