@@ -1,6 +1,6 @@
 const menuHTML = `
 <nav class="nav nav-pills nav-fill flex-column flex-md-row mb-4">
-    <a class="nav-link text-dark" data-page="home" href="mainpage.html">Главная</a>
+    <a class="nav-link text-dark" data-page="home" href="index.html">Главная</a>
     <a class="nav-link text-dark" data-page="shop" href="shop.html">Магазин</a>
     <a class="nav-link text-dark" data-page="educ" href="education.html">Образовательная программа</a>
     <a class="nav-link text-dark" data-page="form" href="forma.html">Форма</a>
